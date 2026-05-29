@@ -1,0 +1,11 @@
+{
+  "persons": [
+    {
+      "aruco_id": 1,
+      "name": "Siva",
+      "role": "visitor",
+      "registered_at": "2026-04-26T19:48:24.619262",
+      "photo": "1_Siva.jpg"
+    }
+  ]
+}

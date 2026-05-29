@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SafeGuard AI | Command Center</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="glow-container"></div>
+    
+    <header>
+        <div class="logo">
+            <span class="pulse"></span>
+            SAFEGUARD AI
+        </div>
+        <nav>
+            <div class="status-indicator">
+                <span class="status-dot"></span>
+                SYSTEM ONLINE
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="metrics">
+            <div class="card glass">
+                <h3>Total Access</h3>
+                <div class="value" id="access-count">124</div>
+            </div>
+            <div class="card glass warning">
+                <h3>Active Alerts</h3>
+                <div class="value" id="alert-count">2</div>
+            </div>
+            <div class="card glass">
+                <h3>Detection Accuracy</h3>
+                <div class="value">99.8%</div>
+            </div>
+        </section>
+
+        <section class="main-grid">
+            <div class="camera-feed glass">
+                <div class="feed-header">LIVE FEED - ZONE A</div>
+                <div class="video-placeholder">
+                    <div class="scanline"></div>
+                    <div class="tracking-box"></div>
+                    <p>SURVEILLANCE MODE ACTIVE</p>
+                </div>
+            </div>
+
+            <div class="logs-container glass">
+                <div class="feed-header">ACTIVITY LOGS</div>
+                <div id="log-list" class="log-list">
+                    <!-- Logs will be injected here -->
+                </div>
+            </div>
+        </section>
+
+        <section class="alerts glass">
+            <div class="feed-header">CRITICAL ALERTS</div>
+            <div id="alert-list" class="alert-list">
+                <!-- Alerts will be injected here -->
+            </div>
+            <button class="btn-primary">Acknowledge All</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

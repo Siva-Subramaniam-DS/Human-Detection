@@ -1,0 +1,6 @@
+2026-04-26 15:07:23,602 INFO     Detector thread starting …
+2026-04-26 15:07:23,602 INFO     Detector thread launched \u2713
+2026-04-26 15:07:23,648 INFO     Starting server at tcp:port=8003:interface=127.0.0.1
+2026-04-26 15:07:23,652 INFO     HTTP/2 support not enabled (install the http2 and tls Twisted extras)
+2026-04-26 15:07:23,654 INFO     Configuring endpoint tcp:port=8003:interface=127.0.0.1
+2026-04-26 15:07:23,657 INFO     Listening on TCP address 127.0.0.1:8003
